@@ -24,6 +24,6 @@ Welcome to the Protei wiki!
 * [10.6.4_Rationale           ](https://github.com/Scoutbots/Protei/wiki/10.6.4_Rationale)
 * [10.9_Mini_Cargo        ](https://github.com/Scoutbots/Protei/wiki/10.9_Mini_Cargo)
 * [11.0_Optimist              ](https://github.com/Scoutbots/Protei/wiki/11.0_Optimist)
-* [11.1_Optimist+           ](https://github.com/Scoutbots/Protei/wiki/11.1_Optimist+)
+* [11.1_Optimist+           ](https://github.com/Scoutbots/Protei/wiki/11.1_Optimist-)
 * [11.2_Cardboard             ](https://github.com/Scoutbots/Protei/wiki/11.2_Cardboard)
 * [12.0_Sputnik             ](https://github.com/Scoutbots/Protei/wiki/12.0_Sputnik)
