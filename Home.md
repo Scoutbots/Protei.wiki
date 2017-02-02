@@ -1,3 +1,4 @@
+![Protei Versions](https://c1.staticflickr.com/1/761/32277703800_79099b3b5a_b.jpg)
 Welcome to the Protei wiki!
 
 * [01.0_Front_Steering          ](https://github.com/Scoutbots/Protei/wiki/01.0_Front_Steering)
