@@ -13,7 +13,7 @@ Protei is a modular, shape-shifting sailing robot. The initial aim of Protei was
 * [05.2_Tickles            ](https://github.com/Scoutbots/Protei/wiki/05.2_Tickles)
 * [05.3_Surface_Control    ](https://github.com/Scoutbots/Protei/wiki/05.3_Surface_Control)
 * [05.4_Pressure             ](https://github.com/Scoutbots/Protei/wiki/05.4_Pressure)
-* [05.5_Articulated+         ](https://github.com/Scoutbots/Protei/wiki/05.5_Articulated+)
+* [05.5_Articulated+         ](https://github.com/Scoutbots/Protei/wiki/05.5_Articulated)
 * [05.6_Converge             ](https://github.com/Scoutbots/Protei/wiki/05.6_Converge)
 * [06.0_Batman                  ](https://github.com/Scoutbots/Protei/wiki/06.0_Batman_Main)
 * [07.0_Vertabrate_Sneel       ](https://github.com/Scoutbots/Protei/wiki/07.0_Vertabrate_Sneel)
