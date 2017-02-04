@@ -36,6 +36,16 @@ Protei is a modular, shape-shifting sailing robot. The initial aim of Protei was
 | [01.0_Front_Steering          ](https://github.com/Scoutbots/Protei/wiki/01.0_Front_Steering) | Cesar Harada | 2010/08/12, Lake Pontchartrain, New Orleans, USA |
 
 
+- [03.0_Ocean_Blimp             ](https://github.com/Scoutbots/Protei/wiki/03.0_Ocean_Blimp) | Cesar Harada, Sey Min | 2010/08/21, Lake Pontchartrain, New Orleans, USA |
+- [02.0_Articulated             ](https://github.com/Scoutbots/Protei/wiki/02.0_Articulated) | Cesar Harada, Sey Min | 2010/08/16, Lake Pontchartrain, New Orleans, USA |
+- [01.0_Front_Steering          ](https://github.com/Scoutbots/Protei/wiki/01.0_Front_Steering) | Cesar Harada | 2010/08/12, Lake Pontchartrain, New Orleans, USA |
+
+
+
+
+
+
+
 #Publications
 
 [Unveil at V2_](http://v2.nl/lab/blog/the-revelation-of-protei_006/view)
