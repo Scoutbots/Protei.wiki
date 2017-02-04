@@ -5,7 +5,7 @@ Protei is a modular, shape-shifting sailing robot. The initial aim of Protei was
 
 # Table of Contents
 | Versions | Maker/Author | Date |
-| --- | --- | -- |
+| --- | --- | --- |
 | [12.0_Sputnik             ](https://github.com/Scoutbots/Protei/wiki/12.0_Sputnik) | | |
 | [11.2_Cardboard             ](https://github.com/Scoutbots/Protei/wiki/11.2_Cardboard) | | |
 | [11.1_Optimist+           ](https://github.com/Scoutbots/Protei/wiki/11.1_Optimist)     | | |
