@@ -4,7 +4,7 @@ Welcome to the Protei wiki!
 Protei is a modular, shape-shifting sailing robot. The initial aim of Protei was to clean up oil spills, but it is now a platform technology to improve robotic navigation. The long term goal of Protei is to deploy autonomous, renewable-energy-powered boats to collect ocean data.
 
 # Table of Contents
-| Versions | Maker/Author | Date | Comments
+| Versions | Maker/Author | Date, Place | Comments
 | --- | --- | --- | --- |
 | [12.0_Sputnik             ](https://github.com/Scoutbots/Protei/wiki/12.0_Sputnik) | | |
 | [11.2_Cardboard             ](https://github.com/Scoutbots/Protei/wiki/11.2_Cardboard) | | |
