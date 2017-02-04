@@ -24,8 +24,7 @@ Protei is a modular, shape-shifting sailing robot. The initial aim of Protei was
 | [07.0_Vertabrate_Sneel       ](https://github.com/Scoutbots/Protei/wiki/07.0_Vertabrate_Sneel)    | Gabriella Levine |
 | [06.0_Batman                  ](https://github.com/Scoutbots/Protei/wiki/06.0_Batman_Main)   | Piem Wirtz, Sebastian Muellauer, Joshua Updyke, Roberto Meléndez, Henrik Rudstrøm, Peter Keen, Julia Cerrud, Aaron Gutierrez, Cesar Harada, Gabriella Levine, Logan Williams, Qiuyang Zhou, Etienne Gernez, Gonzalo Tampier, Sebastian Neitsch |
 | [05.6_Converge             ](https://github.com/Scoutbots/Protei/wiki/05.6_Converge)  | Qiuyang Zhou, Gabriella Levine, Logan Williams, Roberto Melendez, Sebastian Muellauer, Sebastin Neitsch, Cesar Harada, Francois de la Taste  |
-| [05.5_Articulated+         ](https://github.com/Scoutbots/Protei/wiki/05.5_Articulated) | Cesar Harada
-Gabriella Levine, Qiuyang Zhou |
+| [05.5_Articulated+         ](https://github.com/Scoutbots/Protei/wiki/05.5_Articulated) | Cesar Harada, Gabriella Levine, Qiuyang Zhou |
 | [05.4_Pressure             ](https://github.com/Scoutbots/Protei/wiki/05.4_Pressure) | Mathew Lippincott, Logan Williams, Gabriella Levine, Roberto Melendez |
 | [05.3_Surface_Control    ](https://github.com/Scoutbots/Protei/wiki/05.3_Surface_Control)   | Sebastian Muellauer, Qiuyang Zhou |
 | [05.2_Tickles            ](https://github.com/Scoutbots/Protei/wiki/05.2_Tickles)   |  |
