@@ -6,15 +6,15 @@ Protei is a modular, shape-shifting sailing robot. The initial aim of Protei was
 # Table of Contents
 | Versions | Maker/Author | Date |
 | --- | --- | -- |
-| [12.0_Sputnik             ](https://github.com/Scoutbots/Protei/wiki/12.0_Sputnik) | |
-| [11.2_Cardboard             ](https://github.com/Scoutbots/Protei/wiki/11.2_Cardboard) | |
-| [11.1_Optimist+           ](https://github.com/Scoutbots/Protei/wiki/11.1_Optimist)     | |
-| [11.0_Optimist              ](https://github.com/Scoutbots/Protei/wiki/11.0_Optimist)     | |
-| [10.9_Mini_Cargo        ](https://github.com/Scoutbots/Protei/wiki/10.9_Mini_Cargo)    | |
-| [10.6.4_Rationale           ](https://github.com/Scoutbots/Protei/wiki/10.6.4_Rationale)   | |
-| [10.6.3_Dinosaurs                   ](https://github.com/Scoutbots/Protei/wiki/10.6.3_Dinosaurs)  | |
-| [10.6.2_Pop_Corn        ](https://github.com/Scoutbots/Protei/wiki/10.6.2_Pop_Corn) | |
-| [10.6.1_Crazy_man                 ](https://github.com/Scoutbots/Protei/wiki/10.6.1_Crazy_man)      | |
+| [12.0_Sputnik             ](https://github.com/Scoutbots/Protei/wiki/12.0_Sputnik) | | |
+| [11.2_Cardboard             ](https://github.com/Scoutbots/Protei/wiki/11.2_Cardboard) | | |
+| [11.1_Optimist+           ](https://github.com/Scoutbots/Protei/wiki/11.1_Optimist)     | | |
+| [11.0_Optimist              ](https://github.com/Scoutbots/Protei/wiki/11.0_Optimist)     | | |
+| [10.9_Mini_Cargo        ](https://github.com/Scoutbots/Protei/wiki/10.9_Mini_Cargo)    | | |
+| [10.6.4_Rationale           ](https://github.com/Scoutbots/Protei/wiki/10.6.4_Rationale)   | | |
+| [10.6.3_Dinosaurs                   ](https://github.com/Scoutbots/Protei/wiki/10.6.3_Dinosaurs)  | | |
+| [10.6.2_Pop_Corn        ](https://github.com/Scoutbots/Protei/wiki/10.6.2_Pop_Corn) | | |
+| [10.6.1_Crazy_man                 ](https://github.com/Scoutbots/Protei/wiki/10.6.1_Crazy_man)      | | |
 | [10.5.7_Birthday_and_Classic      ](https://github.com/Scoutbots/Protei/wiki/10.5.7_Birthday_and_Classic)     | |
 | [10.5.6_Pink_and_Green          ](https://github.com/Scoutbots/Protei/wiki/10.5.6_Pink_and_Green)    | |
 | [10.0_Unreasonable             ](https://github.com/Scoutbots/Protei/wiki/10.0_Unreasonable)   | |
