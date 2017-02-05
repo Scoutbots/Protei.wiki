@@ -10,13 +10,13 @@ Protei is a modular, shape-shifting sailing robot. The initial aim of Protei was
 | [11.2_Cardboard             ](https://github.com/Scoutbots/Protei/wiki/11.2_Cardboard) | | |
 | [11.1_Optimist+           ](https://github.com/Scoutbots/Protei/wiki/11.1_Optimist)     | | |
 | [11.0_Optimist              ](https://github.com/Scoutbots/Protei/wiki/11.0_Optimist)     |  | |
-| [10.9_Mini_Cargo        ](https://github.com/Scoutbots/Protei/wiki/10.9_Mini_Cargo)    | Cesar HARADA, Guillaume DUPONT, Kwanyuk Agnes CHAN, Ricky LongMing SZETO | |
-| [10.6.4_Rationale           ](https://github.com/Scoutbots/Protei/wiki/10.6.4_Rationale)   | Cesar HARADA, Guillaume DUPONT, Kwanyuk Agnes CHAN | |
-| [10.6.3_Dinosaurs                   ](https://github.com/Scoutbots/Protei/wiki/10.6.3_Dinosaurs)  | Ricky SZETO | |
-| [10.6.2_Pop_Corn        ](https://github.com/Scoutbots/Protei/wiki/10.6.2_Pop_Corn) | Cesar HARADA | |
-| [10.6.1_Crazy_man                 ](https://github.com/Scoutbots/Protei/wiki/10.6.1_Crazy_man)      | Cesar HARADA, Guillaume DUPONT, Kwanyuk Agnes CHAN, Ricky SZETO | |
-| [10.5.7_Birthday_and_Classic      ](https://github.com/Scoutbots/Protei/wiki/10.5.7_Birthday_and_Classic)     | Cesar HARADA, Guillaume DUPONT, Kwanyuk Agnes CHAN |
-| [10.5.6_Pink_and_Green          ](https://github.com/Scoutbots/Protei/wiki/10.5.6_Pink_and_Green)    | Cesar HARADA, Guillaume DUPONT, Kwanyuk Agnes CHAN |
+| [10.9_Mini_Cargo        ](https://github.com/Scoutbots/Protei/wiki/10.9_Mini_Cargo)    | Cesar Harada, Guillaume Dupont, Kwanyuk Agnes Chan, Ricky LongMing Szeto | |
+| [10.6.4_Rationale           ](https://github.com/Scoutbots/Protei/wiki/10.6.4_Rationale)   | Cesar Dupont, Guillaume Dupont, Kwanyuk Agnes Chan | |
+| [10.6.3_Dinosaurs                   ](https://github.com/Scoutbots/Protei/wiki/10.6.3_Dinosaurs)  | Ricky Szeto | |
+| [10.6.2_Pop_Corn        ](https://github.com/Scoutbots/Protei/wiki/10.6.2_Pop_Corn) | Cesar Harada | |
+| [10.6.1_Crazy_man                 ](https://github.com/Scoutbots/Protei/wiki/10.6.1_Crazy_man)      | Cesar Harada, Guillaume Dupont, Kwanyuk Agnes Chan, Ricky Szeto | |
+| [10.5.7_Birthday_and_Classic      ](https://github.com/Scoutbots/Protei/wiki/10.5.7_Birthday_and_Classic)     | Cesar Harada, Guillaume Dupont, Kwanyuk Agnes Chan |
+| [10.5.6_Pink_and_Green          ](https://github.com/Scoutbots/Protei/wiki/10.5.6_Pink_and_Green)    | Cesar Harada, Guillaume Dupont, Kwanyuk Agnes Chan |
 | [10.0_Unreasonable             ](https://github.com/Scoutbots/Protei/wiki/10.0_Unreasonable)   | |
 | [09.5_Vacuum               ](https://github.com/Scoutbots/Protei/wiki/09.5_Vacuum)  | |
 | [09.0_Eindhoven                ](https://github.com/Scoutbots/Protei/wiki/09.0_Eindhoven) | TU Eindhoven | Eindhoven |
